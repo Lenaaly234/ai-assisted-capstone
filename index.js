@@ -1,0 +1,1 @@
+console.log("AI-Assisted Capstone setup is working.");
