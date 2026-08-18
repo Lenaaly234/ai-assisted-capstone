@@ -1,0 +1,1 @@
+# AI-Assisted Capstone This repository contains my capstone project for the AI-assisted development track. ## Project Goal The goal of this project is to build a software project using modern development tools, Git, GitHub, and an AI coding assistant. ## Tech Stack - Node.js - Git - GitHub - Cursor
