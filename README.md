@@ -28,4 +28,22 @@ If you are visiting this repository for the first time, follow these steps to ru
    npm start
    ```
 
-The `start` script runs `node index.js`, which is the application entry point defined in `package.json`.
+The `start` script runs `node index.js`, which starts a local web server with a settings form.
+
+4. **Open the app:** Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Settings Form
+
+The app includes a settings page where you can update profile and preference fields:
+
+| Field | Validation |
+| --- | --- |
+| Display name | Required, 2–50 characters |
+| Email | Required, valid email format |
+| Username | Optional, 3–20 alphanumeric/underscore characters |
+| Bio | Optional, max 200 characters |
+| Theme | Light, dark, or system |
+| Language | English, Spanish, French, or German |
+| Notifications | Email notifications toggle |
+
+Validation runs on the client when you leave a field or submit the form, and again on the server before settings are saved to `data/settings.json`.
