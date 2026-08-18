@@ -1,0 +1,10 @@
+{
+    "name": "ai-assisted-capstone",
+    "version": "1.0.0",
+    "description": "Capstone project for the AI-assisted development track",
+    "main": "index.js",
+    "scripts": {
+      "start": "node index.js"
+    },
+    "license": "MIT"
+  }
