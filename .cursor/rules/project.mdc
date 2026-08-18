@@ -1,0 +1,45 @@
+---
+description: Project-wide development conventions for the AI-Assisted Capstone
+alwaysApply: true
+---
+
+# Project Conventions
+
+## Technology Stack
+
+- Use Node.js LTS as the JavaScript runtime.
+- Use Git and GitHub for version control.
+- Use Cursor as the primary IDE and AI coding assistant.
+
+## Code Style
+
+- Keep code simple, readable, and maintainable.
+- Use clear and descriptive variable and function names.
+- Avoid unnecessary complexity.
+- Add comments only when they improve understanding.
+
+## Documentation
+
+- Keep README.md accurate and easy to understand.
+- Document important setup instructions and project decisions.
+- Update documentation whenever significant project behavior changes.
+
+## Git Conventions
+
+Use Conventional Commits for commit messages.
+
+Examples:
+
+- feat: add new feature
+- fix: correct application bug
+- docs: update documentation
+- chore: update project configuration
+
+Keep commits focused on one logical change whenever possible.
+
+## AI Assistance
+
+- Review existing files before suggesting changes.
+- Explain significant changes clearly.
+- Prefer small and focused edits.
+- Do not remove working functionality unless explicitly requested.
