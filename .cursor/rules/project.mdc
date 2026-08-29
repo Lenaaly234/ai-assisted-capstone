@@ -43,3 +43,10 @@ Keep commits focused on one logical change whenever possible.
 - Explain significant changes clearly.
 - Prefer small and focused edits.
 - Do not remove working functionality unless explicitly requested.
+## Learned Rules from the Workflow Drill
+
+- Every form input with validation must have an explicit label, and validation errors must be programmatically associated with the input using `aria-invalid`, `aria-describedby`, or equivalent accessible semantics.
+
+- Keep form validation logic separate from DOM/UI code and add automated tests for required fields, format rules, boundary values, optional fields, and multiple simultaneous errors.
+
+- Before considering a feature complete, run `npm test` and start the application. Never treat an AI statement that it plans to verify something as proof that the verification actually happened.
