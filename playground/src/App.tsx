@@ -1,5 +1,6 @@
 import "./App.css";
 import ModalDialog from "./components/ModalDialog";
+import Tabs from "./components/Tabs";
 
 function App() {
   return (
@@ -10,12 +11,15 @@ function App() {
         <h1>Accessible Component Fundamentals</h1>
 
         <p>
-          Three interactive components implemented from scratch
-          using React, TypeScript, and WAI-ARIA patterns.
+          Three interactive components implemented from scratch using React,
+          TypeScript, and WAI-ARIA patterns.
         </p>
       </header>
 
-      <ModalDialog />
+      <div className="component-stack">
+        <ModalDialog />
+        <Tabs />
+      </div>
     </main>
   );
 }
