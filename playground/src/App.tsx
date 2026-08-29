@@ -1,6 +1,7 @@
 import "./App.css";
 import ModalDialog from "./components/ModalDialog";
 import Tabs from "./components/Tabs";
+import Disclosure from "./components/Disclosure";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
       <div className="component-stack">
         <ModalDialog />
         <Tabs />
+        <Disclosure />
       </div>
     </main>
   );
